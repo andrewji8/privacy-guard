@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Privacy Guard",
+  "version": "1.0.0",
+  "description": "综合指纹防护：干扰 Canvas/WebGL/Navigator/Screen/Audio 指纹，修复 toString 篡改，伪装时区，屏蔽中文字体探测。",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["bridge.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "action": { "default_popup": "popup.html" },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

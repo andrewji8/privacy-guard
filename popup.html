@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>字体探测屏蔽</h1>
+    <label class="switch">
+      <input type="checkbox" id="toggle" checked>
+      <span class="track"><span class="thumb"></span></span>
+    </label>
+  </header>
+  <p id="status" class="status"></p>
+  <section class="channels">
+    <h2>已接管的探测通道</h2>
+    <ul>
+      <li><code>ctx.measureText().width</code> / 全部 <code>TextMetrics</code></li>
+      <li><code>ctx.fillText</code> 像素 · <code>toDataURL</code></li>
+      <li><code>document.fonts.check() / load()</code></li>
+      <li>JS 创建的 <code>@font-face: src: local()</code> 探针</li>
+    </ul>
+  </section>
+  <footer>微软雅黑 · 苹方 · 宋体 / 黑体 / 楷体 · 思源 &amp; Noto CJK · 细明体 …</footer>
+  <script src="popup.js"></script>
+</body>
+</html>
