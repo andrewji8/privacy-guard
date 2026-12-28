@@ -1,126 +1,128 @@
 # Privacy Guard
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
 > A comprehensive browser fingerprint privacy extension. Merge of four focused anti-fingerprinting tools into one unified Chrome Manifest V3 extension.
 
-## é¡¹ç›®ç®€ä»‹ / About
+## ÏîÄ¿¼ò½é / About
 
-**Privacy Guard** æ˜¯ä¸€ä¸ªç»¼åˆæ€§çš„æµè§ˆå™¨æŒ‡çº¹éšç§é˜²æŠ¤æ‰©å±•ã€‚å®ƒæŠŠå››ä¸ªç‹¬ç«‹ä¸”ç»è¿‡éªŒè¯çš„æŒ‡çº¹é˜²æŠ¤æ¨¡å—åˆå¹¶åˆ°ä¸€ä¸ªç»Ÿä¸€çš„ Chrome Manifest V3 æ‰©å±•ä¸­ï¼Œåœ¨ä¿æŒå„è‡ªåŸæœ‰èƒ½åŠ›çš„åŒæ—¶ï¼Œå‡å°‘äº†è„šæœ¬æ³¨å…¥å†²çªå’Œé‡å¤å·¥ä½œã€‚
+**Privacy Guard** ÊÇÒ»¸ö×ÛºÏĞÔµÄä¯ÀÀÆ÷Ö¸ÎÆÒşË½·À»¤À©Õ¹¡£Ëü°ÑËÄ¸ö¶ÀÁ¢ÇÒ¾­¹ıÑéÖ¤µÄÖ¸ÎÆ·À»¤Ä£¿éºÏ²¢µ½Ò»¸öÍ³Ò»µÄ Chrome Manifest V3 À©Õ¹ÖĞ£¬ÔÚ±£³Ö¸÷×ÔÔ­ÓĞÄÜÁ¦µÄÍ¬Ê±£¬¼õÉÙÁË½Å±¾×¢Èë³åÍ»ºÍÖØ¸´¹¤×÷¡£
 
 This is a comprehensive browser fingerprint privacy extension. It merges four proven anti-fingerprinting modules into a single unified Chrome Manifest V3 extension while preserving each module's original capabilities and reducing script-injection conflicts.
 
-## åŠŸèƒ½ç‰¹æ€§ / Features
+## ¹¦ÄÜÌØĞÔ / Features
 
 ### 1. Fingerprint Jammer
-- Canvas `toDataURL` / `toBlob` åƒç´ çº§éšæœºå™ªç‚¹æ³¨å…¥ï¼ˆä¸´æ—¶ Canvas å¤åˆ¶ï¼Œä¸å½±å“é¡µé¢æ¸²æŸ“ï¼‰
-- WebGL æŒ‡çº¹å¹²æ‰°ï¼šå›ºå®š `UNMASKED_VENDOR_WEBGL` / `UNMASKED_RENDERER_WEBGL`
-- Navigator å±æ€§æ ‡å‡†åŒ–ï¼š`hardwareConcurrency`ã€`deviceMemory`ã€`platform`ã€`languages`ã€`maxTouchPoints`
-- Screen å±æ€§å›ºå®šï¼šåˆ†è¾¨ç‡ã€å¯ç”¨å°ºå¯¸ã€`colorDepth`ã€`pixelDepth`
-- AudioBuffer æå¾®å¼±æµ®ç‚¹å™ªå£°æ³¨å…¥ï¼ˆç¨€ç–é‡‡æ ·ï¼‰
+- Canvas `toDataURL` / `toBlob` ÏñËØ¼¶Ëæ»úÔëµã×¢Èë£¨ÁÙÊ± Canvas ¸´ÖÆ£¬²»Ó°ÏìÒ³ÃæäÖÈ¾£©
+- WebGL Ö¸ÎÆ¸ÉÈÅ£º¹Ì¶¨ `UNMASKED_VENDOR_WEBGL` / `UNMASKED_RENDERER_WEBGL`
+- Navigator ÊôĞÔ±ê×¼»¯£º`hardwareConcurrency`¡¢`deviceMemory`¡¢`platform`¡¢`languages`¡¢`maxTouchPoints`
+- Screen ÊôĞÔ¹Ì¶¨£º·Ö±æÂÊ¡¢¿ÉÓÃ³ß´ç¡¢`colorDepth`¡¢`pixelDepth`
+- AudioBuffer ¼«Î¢Èõ¸¡µãÔëÉù×¢Èë£¨Ï¡Êè²ÉÑù£©
 
 ### 2. Anti-Fingerprint Fixer
-- `Function.prototype.toString` ç¯¡æ”¹æ£€æµ‹ä¿®å¤ï¼Œé˜²æ­¢æŒ‡çº¹è„šæœ¬é€šè¿‡ toString åæŸ¥è‡ªå®šä¹‰ hook
-- Canvas toDataURL ç¨³å®šåŒ–ï¼ˆåŸºäºå†…å®¹ç‰¹å¾çš„å›ºå®šå“ˆå¸Œå°¾éƒ¨ï¼Œæ¶ˆé™¤éšæœºå™ªå£°æ³¢åŠ¨ï¼‰
-- AudioContext `createOscillator` / `start` è¡Œä¸ºä¿®æ­£ï¼Œå¹¶ä¼ªè£… native code æ ¼å¼
-- TTS è¯­éŸ³ä¼ªè£…ï¼šå›ºå®šè¿”å›æ—¥è¯­è¯­éŸ³åˆ—è¡¨ï¼ˆåŒ¹é… JP IP ç¯å¢ƒï¼‰
+- `Function.prototype.toString` ´Û¸Ä¼ì²âĞŞ¸´£¬·ÀÖ¹Ö¸ÎÆ½Å±¾Í¨¹ı toString ·´²é×Ô¶¨Òå hook
+- Canvas toDataURL ÎÈ¶¨»¯£¨»ùÓÚÄÚÈİÌØÕ÷µÄ¹Ì¶¨¹şÏ£Î²²¿£¬Ïû³ıËæ»úÔëÉù²¨¶¯£©
+- AudioContext `createOscillator` / `start` ĞĞÎªĞŞÕı£¬²¢Î±×° native code ¸ñÊ½
+- TTS ÓïÒôÎ±×°£º¹Ì¶¨·µ»ØÈÕÓïÓïÒôÁĞ±í£¨Æ¥Åä JP IP »·¾³£©
 
 ### 3. Timezone Spoofer
-- æ‹¦æˆªå¹¶ç»Ÿä¸€ `Intl.DateTimeFormat`ï¼Œå¼ºåˆ¶è¦†ç›– `timeZone` ä¸º `America/Los_Angeles`
-- æ‹¦æˆª `Date.prototype.getTimezoneOffset`ï¼Œè¿”å›å›ºå®š UTC-8 åç§»
-- ä¿®æ­£ `Date.prototype.toString` / `toLocaleString` ä¸­çš„ GMT ä¿¡æ¯ï¼Œé¿å…æš´éœ²çœŸå®æ—¶åŒº
+- À¹½Ø²¢Í³Ò» `Intl.DateTimeFormat`£¬Ç¿ÖÆ¸²¸Ç `timeZone` Îª `America/Los_Angeles`
+- À¹½Ø `Date.prototype.getTimezoneOffset`£¬·µ»Ø¹Ì¶¨ UTC-8 Æ«ÒÆ
+- ĞŞÕı `Date.prototype.toString` / `toLocaleString` ÖĞµÄ GMT ĞÅÏ¢£¬±ÜÃâ±©Â¶ÕæÊµÊ±Çø
 
 ### 4. CJK Font Guard
-- Canvas 2D `font` å­˜å–å™¨ hookï¼šå¯¹ `measureText` / `fillText` / `strokeText` / `TextMetrics` ç»Ÿä¸€å‡€åŒ–
-- `document.fonts.check()` / `load()` è¿‡æ»¤ä¿æŠ¤å­—ä½“
-- `new FontFace(... src: local("..."))` æ¢é’ˆæ‹¦æˆª
-- Popup å¼€å…³ï¼šé€šè¿‡ `chrome.storage` æ§åˆ¶æ˜¯å¦å¯ç”¨ä¸­æ–‡å­—ä½“æ¢æµ‹å±è”½ï¼Œbridge äº‹ä»¶å®æ—¶åŒæ­¥åˆ° content script
-- é»˜è®¤ä¿æŠ¤å­—ä½“ï¼šå¾®è½¯é›…é»‘ã€è‹¹æ–¹ã€å®‹ä½“/é»‘ä½“/æ¥·ä½“ã€æ€æºé»‘ä½“/å®‹ä½“ã€Noto CJKã€ç»†æ˜ä½“ç­‰
+- Canvas 2D `font` ´æÈ¡Æ÷ hook£º¶Ô `measureText` / `fillText` / `strokeText` / `TextMetrics` Í³Ò»¾»»¯
+- `document.fonts.check()` / `load()` ¹ıÂË±£»¤×ÖÌå
+- `new FontFace(... src: local("..."))` Ì½ÕëÀ¹½Ø
+- Popup ¿ª¹Ø£ºÍ¨¹ı `chrome.storage` ¿ØÖÆÊÇ·ñÆôÓÃÖĞÎÄ×ÖÌåÌ½²âÆÁ±Î£¬bridge ÊÂ¼şÊµÊ±Í¬²½µ½ content script
+- Ä¬ÈÏ±£»¤×ÖÌå£ºÎ¢ÈíÑÅºÚ¡¢Æ»·½¡¢ËÎÌå/ºÚÌå/¿¬Ìå¡¢Ë¼Ô´ºÚÌå/ËÎÌå¡¢Noto CJK¡¢Ï¸Ã÷ÌåµÈ
 
-## æ–‡ä»¶ç»“æ„ / File Structure
+## ÎÄ¼ş½á¹¹ / File Structure
 
 ```
 privacy-guard/
-â”œâ”€â”€ manifest.json         # Chrome Manifest V3 é…ç½®
-â”œâ”€â”€ content.js            # ä¸»å†…å®¹è„šæœ¬ï¼Œåˆå¹¶æ‰€æœ‰æŒ‡çº¹é˜²æŠ¤é€»è¾‘
-â”œâ”€â”€ bridge.js             # Popup â†” Content çŠ¶æ€åŒæ­¥æ¡¥æ¥
-â”œâ”€â”€ popup.html            # æ‰©å±•å¼¹çª—é¡µé¢
-â”œâ”€â”€ popup.js              # å¼¹çª—äº¤äº’é€»è¾‘
-â”œâ”€â”€ popup.css             # å¼¹çª—æ ·å¼
-â”œâ”€â”€ icon16.png            # æ‰©å±•å›¾æ ‡
-â”œâ”€â”€ icon48.png
-â”œâ”€â”€ icon128.png
-â””â”€â”€ README.md             # é¡¹ç›®è¯´æ˜
+©À©¤©¤ manifest.json         # Chrome Manifest V3 ÅäÖÃ
+©À©¤©¤ content.js            # Ö÷ÄÚÈİ½Å±¾£¬ºÏ²¢ËùÓĞÖ¸ÎÆ·À»¤Âß¼­
+©À©¤©¤ bridge.js             # Popup ? Content ×´Ì¬Í¬²½ÇÅ½Ó
+©À©¤©¤ popup.html            # À©Õ¹µ¯´°Ò³Ãæ
+©À©¤©¤ popup.js              # µ¯´°½»»¥Âß¼­
+©À©¤©¤ popup.css             # µ¯´°ÑùÊ½
+©À©¤©¤ icon16.png            # À©Õ¹Í¼±ê
+©À©¤©¤ icon48.png
+©À©¤©¤ icon128.png
+©¸©¤©¤ README.md             # ÏîÄ¿ËµÃ÷
 ```
 
-## å®‰è£…è¯´æ˜ / Installation
+## °²×°ËµÃ÷ / Installation
 
-### å¼€å‘è€…æ¨¡å¼åŠ è½½ / Load in Developer Mode
+### ¿ª·¢ÕßÄ£Ê½¼ÓÔØ / Load in Developer Mode
 
-1. ä¸‹è½½æˆ–å…‹éš†æœ¬é¡¹ç›®åˆ°æœ¬åœ°
-2. æ‰“å¼€ Chromeï¼Œè¿›å…¥ `chrome://extensions/`
-3. å³ä¸Šè§’å¼€å¯ã€Œå¼€å‘è€…æ¨¡å¼ã€
-4. ç‚¹å‡»ã€ŒåŠ è½½å·²è§£å‹çš„æ‰©å±•ç¨‹åºã€
-5. é€‰æ‹©æœ¬é¡¹ç›®æ ¹ç›®å½•ï¼ˆ`privacy-guard/`ï¼‰
-6. å®‰è£…å®Œæˆåï¼Œç‚¹å‡»æ‰©å±•å›¾æ ‡å³å¯æ‰“å¼€ CJK Font Guard å¼€å…³é¢æ¿
+1. ÏÂÔØ»ò¿ËÂ¡±¾ÏîÄ¿µ½±¾µØ
+2. ´ò¿ª Chrome£¬½øÈë `chrome://extensions/`
+3. ÓÒÉÏ½Ç¿ªÆô¡¸¿ª·¢ÕßÄ£Ê½¡¹
+4. µã»÷¡¸¼ÓÔØÒÑ½âÑ¹µÄÀ©Õ¹³ÌĞò¡¹
+5. Ñ¡Ôñ±¾ÏîÄ¿¸ùÄ¿Â¼£¨`privacy-guard/`£©
+6. °²×°Íê³Éºó£¬µã»÷À©Õ¹Í¼±ê¼´¿É´ò¿ª CJK Font Guard ¿ª¹ØÃæ°å
 
-### æƒé™è¯´æ˜ / Permissions
+### È¨ÏŞËµÃ÷ / Permissions
 
-- `storage`ï¼šç”¨äºä¿å­˜ CJK Font Guard å¼€å…³çŠ¶æ€
+- `storage`£ºÓÃÓÚ±£´æ CJK Font Guard ¿ª¹Ø×´Ì¬
 
-## ä½¿ç”¨è¯´æ˜ / Usage
+## Ê¹ÓÃËµÃ÷ / Usage
 
-### é»˜è®¤è¡Œä¸º / Default Behavior
+### Ä¬ÈÏĞĞÎª / Default Behavior
 
-å®‰è£…åæ‰©å±•ä¼šè‡ªåŠ¨åœ¨å…¨éƒ¨é¡µé¢ä»¥ `document_start` + `MAIN world` æ³¨å…¥ `content.js`ï¼Œä»¥ä¸‹é˜²æŠ¤é»˜è®¤æ¿€æ´»ï¼š
+°²×°ºóÀ©Õ¹»á×Ô¶¯ÔÚÈ«²¿Ò³ÃæÒÔ `document_start` + `MAIN world` ×¢Èë `content.js`£¬ÒÔÏÂ·À»¤Ä¬ÈÏ¼¤»î£º
 
-- Canvas / WebGL / Audio / Navigator / Screen æŒ‡çº¹éšæœºåŒ–/æ ‡å‡†åŒ–
-- Function.toString ç¯¡æ”¹ä¿®å¤ä¸ native code ä¼ªè£…
-- æ—¶åŒºä¼ªè£…ä¸º `America/Los_Angeles` (UTC-8)
-- ä¸­æ–‡å­—ä½“æ¢æµ‹å±è”½é»˜è®¤å¼€å¯
+- Canvas / WebGL / Audio / Navigator / Screen Ö¸ÎÆËæ»ú»¯/±ê×¼»¯
+- Function.toString ´Û¸ÄĞŞ¸´Óë native code Î±×°
+- Ê±ÇøÎ±×°Îª `America/Los_Angeles` (UTC-8)
+- ÖĞÎÄ×ÖÌåÌ½²âÆÁ±ÎÄ¬ÈÏ¿ªÆô
 
-### CJK Font Guard å¼€å…³ / Toggle CJK Font Guard
+### CJK Font Guard ¿ª¹Ø / Toggle CJK Font Guard
 
-ç‚¹å‡»æµè§ˆå™¨å·¥å…·æ ä¸Šçš„æ‰©å±•å›¾æ ‡ï¼Œå¯æ‰“å¼€å¼¹çª—æ§åˆ¶ä¸­æ–‡å­—ä½“æ¢æµ‹å±è”½ï¼š
+µã»÷ä¯ÀÀÆ÷¹¤¾ßÀ¸ÉÏµÄÀ©Õ¹Í¼±ê£¬¿É´ò¿ªµ¯´°¿ØÖÆÖĞÎÄ×ÖÌåÌ½²âÆÁ±Î£º
 
-- **å¼€å¯**ï¼šCanvas å®½åº¦æ¢æµ‹ã€`document.fonts` APIã€`@font-face local()` æ¢é’ˆå‡ä¼šè¿”å›â€œæœªå®‰è£…â€ä¸€è‡´ç»“æœ
-- **å…³é—­**ï¼šé¡µé¢å¯æ­£å¸¸æ¢æµ‹æœ¬æœºå·²å®‰è£…çš„ä¸­æ–‡å­—ä½“
+- **¿ªÆô**£ºCanvas ¿í¶ÈÌ½²â¡¢`document.fonts` API¡¢`@font-face local()` Ì½Õë¾ù»á·µ»Ø¡°Î´°²×°¡±Ò»ÖÂ½á¹û
+- **¹Ø±Õ**£ºÒ³Ãæ¿ÉÕı³£Ì½²â±¾»úÒÑ°²×°µÄÖĞÎÄ×ÖÌå
 
-å¼€å…³çŠ¶æ€ä¼šé€šè¿‡ `chrome.storage.local` æŒä¹…åŒ–ï¼Œå¹¶åœ¨æ‰€æœ‰æ ‡ç­¾é¡µä¸­å®æ—¶ç”Ÿæ•ˆã€‚
+¿ª¹Ø×´Ì¬»áÍ¨¹ı `chrome.storage.local` ³Ö¾Ã»¯£¬²¢ÔÚËùÓĞ±êÇ©Ò³ÖĞÊµÊ±ÉúĞ§¡£
 
-## æŠ€æœ¯ç»†èŠ‚ / Technical Details
+## ¼¼ÊõÏ¸½Ú / Technical Details
 
-### æ³¨å…¥é¡ºåº / Injection Order
+### ×¢ÈëË³Ğò / Injection Order
 
-- `content.js`ï¼š`run_at: document_start`ï¼Œ`world: MAIN`ï¼Œ`all_frames: true`ï¼Œç¡®ä¿åœ¨æ‰€æœ‰é¡µé¢è„šæœ¬ä¹‹å‰æ‰§è¡Œï¼Œé¿å…è¢«æ£€æµ‹åˆ° hook ç—•è¿¹
-- `bridge.js`ï¼š`run_at: document_start`ï¼Œ`all_frames: true`ï¼Œè´Ÿè´£ä» `chrome.storage` è¯»å–ç”¨æˆ·å¼€å…³å¹¶åˆ†å‘ `__cjkFontGuardSet` è‡ªå®šä¹‰äº‹ä»¶
+- `content.js`£º`run_at: document_start`£¬`world: MAIN`£¬`all_frames: true`£¬È·±£ÔÚËùÓĞÒ³Ãæ½Å±¾Ö®Ç°Ö´ĞĞ£¬±ÜÃâ±»¼ì²âµ½ hook ºÛ¼£
+- `bridge.js`£º`run_at: document_start`£¬`all_frames: true`£¬¸ºÔğ´Ó `chrome.storage` ¶ÁÈ¡ÓÃ»§¿ª¹Ø²¢·Ö·¢ `__cjkFontGuardSet` ×Ô¶¨ÒåÊÂ¼ş
 
-### toString ä¼ªè£…ç­–ç•¥ / toString Disguise Strategy
+### toString Î±×°²ßÂÔ / toString Disguise Strategy
 
-æ‰©å±•å†…éƒ¨ç»´æŠ¤ä¸€ä¸ª `disguise Map`ï¼Œå¯¹æ‰€æœ‰è¢«æ›¿æ¢çš„å‡½æ•°ç»Ÿä¸€è¿”å›æ ‡å‡†æ ¼å¼ï¼š
+À©Õ¹ÄÚ²¿Î¬»¤Ò»¸ö `disguise Map`£¬¶ÔËùÓĞ±»Ìæ»»µÄº¯ÊıÍ³Ò»·µ»Ø±ê×¼¸ñÊ½£º
 
 ```
 function name() { [native code] }
 ```
 
-é€šè¿‡ Proxy ç»Ÿä¸€æ‹¦æˆª `Function.prototype.toString`ï¼Œæ—¢ä¿®å¤ Anti-Fingerprint Fixer çš„ toString æ£€æµ‹æ¼æ´ï¼Œä¹Ÿä¸º CJK Font Guard çš„æ‰€æœ‰è‡ªå®šä¹‰ hook æä¾›ä¸€è‡´çš„ native code ä¼ªè£…ã€‚
+Í¨¹ı Proxy Í³Ò»À¹½Ø `Function.prototype.toString`£¬¼ÈĞŞ¸´ Anti-Fingerprint Fixer µÄ toString ¼ì²âÂ©¶´£¬Ò²Îª CJK Font Guard µÄËùÓĞ×Ô¶¨Òå hook Ìá¹©Ò»ÖÂµÄ native code Î±×°¡£
 
-### Canvas åŒé‡å¤„ç† / Dual Canvas Protection
+### Canvas Ë«ÖØ´¦Àí / Dual Canvas Protection
 
-Fingerprint Jammer å¯¹ Canvas åƒç´ æ³¨å…¥éšæœºå™ªç‚¹ï¼ŒAnti-Fingerprint Fixer åœ¨æ­¤åŸºç¡€ä¸Šå¯¹ toDataURL ç»“æœè¿½åŠ å›ºå®šå†…å®¹å“ˆå¸Œå°¾éƒ¨ã€‚ä¸¤è€…å åŠ æ—¢å®ç°äº†ä¸å¯é¢„æµ‹çš„åƒç´ å˜åŒ–ï¼Œåˆä¿è¯äº†åŒä¸€ Canvas åœ¨ä¸åŒæ—¶é—´è¿”å›çš„ base64 å…·æœ‰ç¨³å®šçš„å°¾éƒ¨ç‰¹å¾ï¼Œé™ä½è¢«ç†µå€¼åˆ†æè¯†åˆ«çš„æ¦‚ç‡ã€‚
+Fingerprint Jammer ¶Ô Canvas ÏñËØ×¢ÈëËæ»úÔëµã£¬Anti-Fingerprint Fixer ÔÚ´Ë»ù´¡ÉÏ¶Ô toDataURL ½á¹û×·¼Ó¹Ì¶¨ÄÚÈİ¹şÏ£Î²²¿¡£Á½Õßµş¼Ó¼ÈÊµÏÖÁË²»¿ÉÔ¤²âµÄÏñËØ±ä»¯£¬ÓÖ±£Ö¤ÁËÍ¬Ò» Canvas ÔÚ²»Í¬Ê±¼ä·µ»ØµÄ base64 ¾ßÓĞÎÈ¶¨µÄÎ²²¿ÌØÕ÷£¬½µµÍ±»ìØÖµ·ÖÎöÊ¶±ğµÄ¸ÅÂÊ¡£
 
-## å…¼å®¹æ€§ / Compatibility
+## ¼æÈİĞÔ / Compatibility
 
-- Chrome 88+ ï¼ˆManifest V3ï¼‰
+- Chrome 88+ £¨Manifest V3£©
 - Edge 88+
-- å…¶ä»–åŸºäº Chromium çš„ç°ä»£æµè§ˆå™¨
+- ÆäËû»ùÓÚ Chromium µÄÏÖ´úä¯ÀÀÆ÷
 
-## å·²çŸ¥é™åˆ¶ / Known Limitations
+## ÒÑÖªÏŞÖÆ / Known Limitations
 
-- æ—¶åŒºä¼ªè£…ç›®å‰å›ºå®šä¸º `America/Los_Angeles`ï¼Œå¦‚éœ€åˆ‡æ¢è¯·ä¿®æ”¹ `content.js` ä¸­çš„ `targetTimezone`
-- Audio æŒ‡çº¹å™ªå£°éå¸¸å¾®å¼±ï¼Œä»…ç”¨äºæ”¹å˜æµ®ç‚¹è¿ç®—ç»“æœï¼›å¦‚éœ€æ›´å¼ºä¿æŠ¤å¯è°ƒæ•´é‡‡æ ·å¯†åº¦
-- WebGL å‚å•†/æ¸²æŸ“å™¨ç›®å‰å›ºå®šä¸º `Intel Inc.` / `Intel Iris OpenGL Engine`
+- Ê±ÇøÎ±×°Ä¿Ç°¹Ì¶¨Îª `America/Los_Angeles`£¬ÈçĞèÇĞ»»ÇëĞŞ¸Ä `content.js` ÖĞµÄ `targetTimezone`
+- Audio Ö¸ÎÆÔëÉù·Ç³£Î¢Èõ£¬½öÓÃÓÚ¸Ä±ä¸¡µãÔËËã½á¹û£»ÈçĞè¸üÇ¿±£»¤¿Éµ÷Õû²ÉÑùÃÜ¶È
+- WebGL ³§ÉÌ/äÖÈ¾Æ÷Ä¿Ç°¹Ì¶¨Îª `Intel Inc.` / `Intel Iris OpenGL Engine`
 
-## å¼€æºåè®® / License
+## ¿ªÔ´Ğ­Òé / License
 
 MIT
